@@ -163,8 +163,7 @@ El microcontrolador ATmega 2560, cuenta con una interfaz JTAG, la cual no se con
 Estos pines quedan inutilizados ya que se van a utilizar para este propósito. 
 
 ### Pinout 
-![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/Pin%20Out%20Cable_Mesa%20de%20trabajo%201.png)
-![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/tablas_pines.png)
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/Pin%20Out%20Cable_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201.png)
 
 * **TCK** : Señal de reloj.
 * **TMS** : Señal de control. 
