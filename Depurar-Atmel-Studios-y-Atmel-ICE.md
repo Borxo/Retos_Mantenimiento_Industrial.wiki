@@ -26,18 +26,18 @@ Una celda lógica Boundary Scan, se componen de dos multiplexores y dos Flip-Flo
 Como se puede observar en el esquema anterior existen dos caminos diferenciados y el poder que elegir el tipo de señal que sale por el pin de salida, es el último multiplexor del circuito. 
 En el caso que el multiplexor elija la opción “0”, la señal de la entrada (NDI) pasa directamente al pin salida (NDO) se trata del modo normal del integrado. 
 
-Recorrido NDI a NDO 
+**Recorrido NDI a NDO** 
 ![](https://github.com/Borxo/Retos_Matenimiento_Industrial/blob/master/Control_huella/Imagenes/Celda_Normal_Mesa%20de%20trabajo%201.png)
 
-Recorrido NDI a TDO 
+**Recorrido NDI a TDO** 
 ![](https://github.com/Borxo/Retos_Matenimiento_Industrial/blob/master/Control_huella/Imagenes/Celda_NDI%20a%20TDO_Mesa%20de%20trabajo%201.png)
 
 Pero cuando se utiliza el JTAG, el ultimo multiplexor elige el segundo camino “1”.  El primer multiplexor permite elegir los datos que vienen del circuito o datos que el usuario quiere poner para probar el circuito (TDI), esta información pasa al primer Flip-Flop, que almacena los datos a través de una señal de reloj, estos datos luego son pasados a dos sitios uno a la salida de datos del JTAG (TDO) y otra a la entrada del segundo Flip-Flop, que cargara esa información en el a través de otra señal de reloj y esa información saldrá por el pin de salida (NDO). 
 
-Recorrido TDI a TDO 
+**Recorrido TDI a TDO** 
 ![](https://github.com/Borxo/Retos_Matenimiento_Industrial/blob/master/Control_huella/Imagenes/Celda_TDI%20a%20TDO_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201.png)
 
-Recorrido TDI a TDO y NDO
+**Recorrido TDI a TDO y NDO**
 ![](https://github.com/Borxo/Retos_Matenimiento_Industrial/blob/master/Control_huella/Imagenes/Celda_TDI%20a%20TDO%20y%20NDO_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201_Mesa%20de%20trabajo%201.png)
 
 ## Registros 
