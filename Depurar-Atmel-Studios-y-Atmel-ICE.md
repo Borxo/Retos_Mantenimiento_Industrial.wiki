@@ -108,6 +108,19 @@ Se trata de una herramienta de desarrollo para depurar y programas microcontrola
     * Programación de todas las MCU tinyAVR de 8 bits con soporte para la interfaz TPI.
     * Programación y depuración de todas las MCU AVR de 8 bits con UPDI.
 
+### Hardware 
+Para conectar el Atmel-ICE a dicho pines, se debe utilizar un cable de 10 salidas, ya que el conector que viene con el Atmel-ICE Basic Kit, solo tiene el conector de 6 pines para conectarlo a la interfaz ICSP. 
+
+Para ello microchip ofrece dos sistemas que se pueden adquirir, uno se trata de un cable “pulpo”, el cual, se compone de los diez cables en pines hembra de 2.54mm y otro es una PCB que sirve como adaptador de diversas clavijas. 
+
+* 10 Pines para JTAG/SWD 
+* 20 Pines para SAM JTAG/SWD
+* 6 Pines prar SPI/debugWire/aWire/PDI. 
+
+Su funcionamiento es muy sencillo ya que se utiliza el cable de 6 pines, que viene con el Atmel-ICE basic Kit, se conecta a la placa el conector que se encuentra en el medio del cable, el cual, si lleva cableado los 10 pines. 
+
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/GUID-528286FD-BEDF-4912-B253-E5E09C0F3D87-low.jpg)
+
 ## Atmel Studios 
 
 Se trata de una plataforma de desarrollo integrada (IDP), para el desarrollo y depuración de aplicación para microcontroladores AVR y SAM.  Admite la programación tanta en C/ C++ o en lenguaje ensamblador.
@@ -120,6 +133,8 @@ Antes de poder programar y depurar el microcontrolador, se debe configurar para 
 
 En primer lugar, se conectará el Atmel- ICE al ordenador por medio de un puerto USB, por otro lado, se conectará el cable al puerto AVR del Atmel-ICE, con la clavija de 6 entradas se conectará al puerto ICSP del Arduino mega 2560.
 (Imagen del arduino con el cable)
+
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/atmel-ice-mega-icsp.jpg)
 
 >>**¡ATENCIÓN!** El conector de 6 Pines del cable Atmel-ICE se debe conectar con la muesca apuntado hacia dentro del Arduino, es decir, hacia el integrado. Como observación para depurar con Arduino uno se deberá colocar el cable de la misma manera, pero en el Arduino nano de colocarse de manera contraria
 
@@ -147,6 +162,19 @@ Las demás opciones se dejarán como se encuentran, se pulsa el botón Program p
 El microcontrolador ATmega 2560, cuenta con una interfaz JTAG, la cual no se contempla en la placa del Arduino Mega, pero se pueden acceder a dichos pines a través del Puerto F del microcontrolador, que corresponden a los pines analógicos del A0 al A7 del Arduino.
 Estos pines quedan inutilizados ya que se van a utilizar para este propósito. 
 
+### Pinout 
+
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/tablas_pines.png)
+
+* **TCK** : Señal de reloj.
+* **TMS** : Señal de control. 
+* **TDI** : Entrada de datos.
+* **TDO** : Salida de datos.
+* **TRST** : Señal de Reset control TAP del JTAG (Solo con AVR).
+* **SRST** : Selak de reset. 
+* **VCC** : Voltaje de referencia (3mA en debugWire y 1m en el resto).
+* **GND** : Tierra.
+
 ### Registro Puerto F 
 ![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/Registro_PORTF-01.png)
 **PORTF7 (TDI,AC7 (Entrada de datos o ADC))**
@@ -167,14 +195,3 @@ Estos pines quedan inutilizados ya que se van a utilizar para este propósito.
 
 **PROTF<3:0> (ADC<3:0> (ADC))**
 * Solo funcionan como canal del convertidor analógico digital. 
-
-### Hardware 
-Para conectar el Atmel-ICE a dicho pines, se debe utilizar un cable de 10 salidas, ya que el conector que viene con el Atmel-ICE, solo tiene el conector de 6 pines para conectarlo a la interfaz ICSP. 
-
-Para ello microchip ofrece dos sistemas que el puedes comprar, uno se trata de un cable “pulpo”, el cual, se compone de los diez cables en pines hembra de 2.54mm y otro es una placa que sirve como adaptador de diversas clavijas. 
-
-* 10 Pines para JTAG/SWD 
-* 20 Pines para SAM JTAG/SWD
-* 6 Pines prar SPI/debugWire/aWire/PDI. 
-
-Su funcionamiento es muy sencillo ya que se utiliza el cable de 6 pines, que viene con el Atmel-ICE basic Kit, se conecta a la placa el conector que se encuentra en el medio del cable, el cual, si lleva cableado los 10 pines. 
