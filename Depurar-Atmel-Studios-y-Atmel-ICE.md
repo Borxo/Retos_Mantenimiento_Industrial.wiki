@@ -7,6 +7,8 @@ Con la herramienta Atmel-ICE se realiza de una manera mucho más sencilla y ráp
 ## Arquitectura JTAG
 JTAG (Join Test Action Group), se trata de un bus de datos que se estandarizo en 1990, se creo para testear distintos integrados en una misma placa Impresa. En la actualidad se utiliza como sistema depuración de aplicaciones embebidas como serían las FPGA’s y microcontroladores. 
 
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/JTAG_Principal_Mesa%20de%20trabajo%201.png)
+
 ## IEE Std 1149.1 
 Se tata de un protocolo y el desarrollo de la arquitectura boundary-scan, donde participaron más de 200 empresas de la electrónica del momento, como IBM o Texas Instrument. Este estándar fue una revolución en la electrónica, ya que estandarizar y bajaría los costes de producción y desarrollo de productos.
 ## Boundary Scan Archicture 
