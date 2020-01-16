@@ -21,7 +21,7 @@ Cuando está el integrado funciona normal, las señales entran y salen librement
 
 Una celda lógica Boundary Scan, se componen de dos multiplexores y dos Flip-Flop. 
 
-(Imagen normal)
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/Celda%20Principal_Mesa%20de%20trabajo%201.png)
 
 Como se puede observar en el esquema anterior existen dos caminos diferenciados y el poder que elegir el tipo de señal que sale por el pin de salida, es el último multiplexor del circuito. 
 En el caso que el multiplexor elija la opción “0”, la señal de la entrada (NDI) pasa directamente al pin salida (NDO) se trata del modo normal del integrado. 
@@ -47,7 +47,7 @@ Es el encargado de suministrar instrucciones, requeridas para acceder a un deter
 
 Antes de ser enviados por el TDO, el controlador TAP, manda la señal de control UPDATEIR, haciendo que un latch en el registro de instrucciones a otro Latch donde se mantendrá la instrucción hasta que se vuelva a reescribir dicho registro. 
 
-![](https://github.com/Borxo/Retos_Matenimiento_Industrial/blob/master/Control_huella/Imagenes/Registro%20de%20instrucciones-01.png)
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/REgistro%20instruciones_2_Mesa%20de%20trabajo%201.png)
 
 ### Instrucciones IEEE Std 1149.1
 
@@ -146,25 +146,24 @@ El microcontrolador ATmega 2560, cuenta con una interfaz JTAG, la cual no se con
 Estos pines quedan inutilizados ya que se van a utilizar para este propósito. 
 
 ### Registro Puerto F 
-(Imagen del registro)
-
-**TDI,AC7 (Entrada de datos o ADC)**
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/Registro_PORTF-01.png)
+**PORTF7 (TDI,AC7 (Entrada de datos o ADC))**
 *  Si la interfaz JTAG esta deshabilitada, podrá funcionar como un canal 7 del convertidor Analógico digital. 
 * Si la interfaz JTAG esta habilitada, funcionara como la entrada de datos de la interfaz, ya sea para instrucciones para los registros o datos. 
 
-**TDO, AC6 (Entrada de datos o ADC)**
+**PORTF6 (TDO, AC6 (Entrada de datos o ADC))**
 *  Si la interfaz JTAG esta deshabilitada, podrá funcionar como un canal 6 del convertidor Analógico digital. 
 * Si la interfaz JTAG está habilitada, funcionara como la salida de datos de la interfaz, ya sea para instrucciones para los registros o datos. Como característica especial, este pin tiene conectado un buffer de tres estados.  
 
-**TMS, ADC5 (Entrada de datos o ADC)**
+**PORTF5 (TMS, ADC5 (Entrada de datos o ADC))**
 *  Si la interfaz JTAG esta deshabilitada, podrá funcionar como un canal 5 del convertidor Analógico digital. 
 * Si la interfaz JTAG esta habilitada, es el pin que controla maquina de estados del TAP.  
 
-**TCK, ADC4 (Entrada de datos o ADC)**
+**PORTF4 (TCK, ADC4 (Entrada de datos o ADC))**
 *  Si la interfaz JTAG esta deshabilitada, podrá funcionar como un canal 4 del convertidor Analógico digital 
 * Si la interfaz JTAG está habilitada, enviara por este pin el reloj, ya que se trata de una conexión síncrona
 
-**ADC<3:0> (ADC)**
+**PROTF<3:0> (ADC<3:0> (ADC))**
 * Solo funcionan como canal del convertidor analógico digital. 
 
 ### Hardware 
