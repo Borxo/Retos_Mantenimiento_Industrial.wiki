@@ -195,5 +195,6 @@ Estos pines quedan inutilizados ya que se van a utilizar para este propósito.
 
 **PROTF<3:0> (ADC<3:0> (ADC))**
 * Solo funcionan como canal del convertidor analógico digital. 
-### Conexión Atmel-ICE y Arduino Mega 2560 
+## Conexión Atmel-ICE y Arduino Mega 2560 
+Como se ha comentado anteriormente, para realizar el debug y la programación con el Atme-ICE en Arduino Mega se debe realizar por medio unos conectores especiales. En este caso se utilizará la PCB que facilita la empresa Microchip. Donde se cablera con el Atmel-ICE por medio del cable de 10 pines y después el conector 10 grande se cableará al Arduino Mega, por medio de los pines, comentados en el apartado anterior. 
 ![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/GUID-AF0F8996-C240-4F5F-8C78-0221BD389154-low.png)
