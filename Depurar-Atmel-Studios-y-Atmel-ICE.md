@@ -195,3 +195,5 @@ Estos pines quedan inutilizados ya que se van a utilizar para este propósito.
 
 **PROTF<3:0> (ADC<3:0> (ADC))**
 * Solo funcionan como canal del convertidor analógico digital. 
+### Conexión Atmel-ICE y Arduino Mega 2560 
+![](https://github.com/Borxo/Retos_Mantenimiento_Industrial/blob/master/Control_huella/Imagenes/GUID-AF0F8996-C240-4F5F-8C78-0221BD389154-low.png)
